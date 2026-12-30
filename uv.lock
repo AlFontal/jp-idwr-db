@@ -245,7 +245,7 @@ wheels = [
 
 [[package]]
 name = "jp-idwr-db"
-version = "2026.12.23"
+version = "2026.12.30"
 source = { editable = "." }
 dependencies = [
     { name = "fastexcel" },

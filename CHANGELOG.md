@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.30 - 2026-12-30
+
+- Refreshed bullet release assets through 2026-W51 and sentinel assets through 2026-W51.
+- Automated weekly data refresh release.
+
 ## 2026.12.23 - 2026-12-23
 
 - Refreshed bullet release assets through 2026-W50 and sentinel assets through 2026-W50.
